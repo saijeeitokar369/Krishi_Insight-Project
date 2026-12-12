@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Farm and soil insights dashboard for KrishiInsight." />
+    <title>KrishiInsight | Farm Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="interior-page dashboard-page">
+    <header>
+      <a href="index.html" aria-label="KrishiInsight home">KrishiInsight</a>
+
+      <label for="language" data-en="Language" data-hi="भाषा">Language</label>
+      <select id="language" name="language" aria-label="Choose language">
+        <option value="en">English</option>
+        <option value="hi">हिंदी</option>
+      </select>
+
+      <nav aria-label="Main navigation">
+        <a href="index.html" data-en="Home" data-hi="होम">Home</a>
+        <a href="recommendation.html" data-en="Farm details" data-hi="खेत की जानकारी">Farm details</a>
+        <a href="help.html" data-en="Help" data-hi="सहायता">Help</a>
+      </nav>
+    </header>
+
+    <main class="dashboard-main">
+      <section class="dashboard-hero">
+        <p class="eyebrow" data-en="FARM INSIGHTS" data-hi="खेत की जानकारी">
+          FARM INSIGHTS
+        </p>
+        <h1 data-en="Your farm dashboard" data-hi="आपका खेत डैशबोर्ड">
+          Your farm dashboard
+        </h1>
+        <p data-en="Charts are based on farm details submitted in this browser session."
+           data-hi="चार्ट इस ब्राउज़र सत्र में भेजी गई खेत की जानकारी पर आधारित हैं।">
+          Charts are based on farm details submitted in this browser session.
+        </p>
+        <a class="primary-button" href="recommendation.html"
+           data-en="Add farm details" data-hi="खेत की जानकारी जोड़ें">
+          Add farm details
+        </a>
+      </section>
+
+      <section class="dashboard-stats" aria-label="Farm summary">
+        <article class="stat-card">
+          <span data-en="Farm submissions" data-hi="खेत की प्रविष्टियाँ">Farm submissions</span>
+          <strong id="stat-submissions">0</strong>
+        </article>
+        <article class="stat-card">
+          <span data-en="Locations entered" data-hi="भरे गए स्थान">Locations entered</span>
+          <strong id="stat-locations">0</strong>
+        </article>
+        <article class="stat-card">
+          <span data-en="Soil pH records" data-hi="मिट्टी के pH रिकॉर्ड">Soil pH records</span>
+          <strong id="stat-ph">0</strong>
+        </article>
+      </section>
+
+      <section class="dashboard-chart-grid" aria-label="Farm charts">
+        <article class="chart-card">
+          <h2 data-en="Farm entries by location" data-hi="स्थान के अनुसार खेत की प्रविष्टियाँ">
+            Farm entries by location
+          </h2>
+          <p data-en="Counts from your saved submissions"
+             data-hi="आपकी सेव की गई प्रविष्टियों की गिनती">
+            Counts from your saved submissions
+          </p>
+          <div id="chart-locations" class="bar-chart"></div>
+        </article>
+
+        <article class="chart-card">
+          <h2 data-en="Soil types reported" data-hi="बताए गए मिट्टी के प्रकार">
+            Soil types reported
+          </h2>
+          <p data-en="Based only on soil types entered in the form"
+             data-hi="केवल फ़ॉर्म में भरे गए मिट्टी के प्रकारों पर आधारित">
+            Based only on soil types entered in the form
+          </p>
+          <div id="chart-soils" class="bar-chart"></div>
+        </article>
+
+        <article class="chart-card chart-card-wide">
+          <h2 data-en="Soil pH values entered" data-hi="भरी गई मिट्टी के pH की जानकारी">
+            Soil pH values entered
+          </h2>
+          <p data-en="Scale shown from 0 to 14. This chart displays entered values; it is not a soil diagnosis."
+             data-hi="माप 0 से 14 तक है। यह भरी गई वैल्यू दिखाता है, मिट्टी की जाँच नहीं है।">
+            Scale shown from 0 to 14. This chart displays entered values; it is not a soil diagnosis.
+          </p>
+          <div id="chart-ph" class="bar-chart"></div>
+        </article>
+      </section>
+
+      <section class="dashboard-notice">
+        <h2 data-en="Local soil and weather reports" data-hi="स्थानीय मिट्टी और मौसम की रिपोर्ट">
+          Local soil and weather reports
+        </h2>
+        <p data-en="Verified regional soil data and live weather are not connected yet. The app will need reliable data sources before it can report local problems or conditions."
+           data-hi="जाँचा हुआ क्षेत्रीय मिट्टी डेटा और लाइव मौसम अभी जुड़े नहीं हैं। स्थानीय समस्याएँ या हालात बताने से पहले ऐप को भरोसेमंद डेटा स्रोत चाहिए।">
+          Verified regional soil data and live weather are not connected yet. The app will need reliable data sources before it can report local problems or conditions.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p data-en="Charts summarize submitted entries; they do not represent all farms in a location."
+         data-hi="चार्ट भेजी गई प्रविष्टियों का सारांश हैं; ये किसी स्थान के सभी खेतों का प्रतिनिधित्व नहीं करते।">
+        Charts summarize submitted entries; they do not represent all farms in a location.
+      </p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

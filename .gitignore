@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+
+analytics/.venv/
+analytics/.venv-copy/
+
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal

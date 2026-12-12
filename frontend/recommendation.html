@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Enter your farm location and known soil details in KrishiInsight."
+    />
+    <title
+      data-en="Farm details | KrishiInsight"
+      data-hi="खेत की जानकारी | KrishiInsight"
+    >Farm details | KrishiInsight</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">KrishiInsight</a>
+
+      <div class="language-control">
+        <label for="language" data-en="Language" data-hi="भाषा">Language</label>
+        <select id="language" name="language" aria-label="Choose language">
+          <option value="en">English</option>
+          <option value="hi">हिंदी</option>
+        </select>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-en="Home" data-hi="होम">Home</a>
+        <a href="history.html" data-en="Dashboard" data-hi="डैशबोर्ड">Dashboard</a>
+        <a href="help.html" data-en="Help" data-hi="सहायता">Help</a>
+      </nav>
+    </header>
+
+    <main class="interior-page">
+      <section class="interior-hero" aria-labelledby="farm-heading">
+        <div>
+          <p class="eyebrow" data-en="Crop planning" data-hi="फसल की योजना">
+            Crop planning
+          </p>
+          <h1 id="farm-heading"
+              data-en="Tell us about your farm"
+              data-hi="अपने खेत के बारे में जानकारी दें">
+            Tell us about your farm
+          </h1>
+          <p data-en="Share the details you know. Soil information can be left blank if you are unsure."
+             data-hi="जो जानकारी पता है, वह भरें। मिट्टी की जानकारी न पता हो तो उसे खाली छोड़ सकते हैं।">
+            Share the details you know. Soil information can be left blank if
+            you are unsure.
+          </p>
+        </div>
+      </section>
+
+      <form id="crop-details-form" class="form-panel">
+        <fieldset>
+          <legend data-en="Location" data-hi="खेत की जगह">Location</legend>
+
+          <label for="location"
+                 data-en="Village, town, or district"
+                 data-hi="गाँव, कस्बा या जिला">
+            Village, town, or district
+          </label>
+
+          <input
+            type="text"
+            id="location"
+            name="location"
+            autocomplete="address-level2"
+            required
+            aria-describedby="location-help"
+          />
+
+          <p id="location-help"
+             data-en="Enter a nearby place name. Automatic location lookup is planned for a later phase."
+             data-hi="अपने पास की जगह का नाम भरें। जगह अपने-आप ढूँढ़ने की सुविधा बाद में बनाई जाएगी।">
+            Enter a nearby place name. Automatic location lookup is planned for
+            a later phase.
+          </p>
+
+          <button type="button" id="use-location">
+            <span data-en="Use my location" data-hi="मेरी जगह इस्तेमाल करें">
+              Use my location
+            </span>
+          </button>
+        </fieldset>
+
+        <fieldset>
+          <legend data-en="Soil details" data-hi="मिट्टी की जानकारी">
+            Soil details
+          </legend>
+
+          <label for="soil-type"
+                 data-en="Soil type, if known"
+                 data-hi="मिट्टी का प्रकार, अगर पता हो">
+            Soil type, if known
+          </label>
+
+          <select id="soil-type" name="soilType">
+            <option value="" data-en="Choose an option" data-hi="एक विकल्प चुनें">
+              Choose an option
+            </option>
+            <option value="sandy" data-en="Sandy" data-hi="रेतीली">Sandy</option>
+            <option value="loamy" data-en="Loamy" data-hi="दोमट">Loamy</option>
+            <option value="clay" data-en="Clay" data-hi="चिकनी">Clay</option>
+            <option value="silty" data-en="Silty" data-hi="गाद वाली">Silty</option>
+            <option value="unknown" data-en="I don’t know" data-hi="मुझे नहीं पता">
+              I don’t know
+            </option>
+            <option value="other" data-en="Other" data-hi="अन्य">Other</option>
+          </select>
+
+          <label for="soil-ph"
+                 data-en="Soil pH, if known"
+                 data-hi="मिट्टी का pH, अगर पता हो">
+            Soil pH, if known
+          </label>
+
+          <input
+            type="number"
+            id="soil-ph"
+            name="soilPh"
+            min="0"
+            max="14"
+            step="0.1"
+            inputmode="decimal"
+            aria-describedby="soil-ph-help"
+          />
+
+          <p id="soil-ph-help"
+             data-en="You can find pH on a soil test report. Leave this blank if you don’t know it."
+             data-hi="मिट्टी की जाँच की रिपोर्ट में pH दिया हो सकता है। पता न हो तो इसे खाली छोड़ दें।">
+            You can find pH on a soil test report. Leave this blank if you
+            don’t know it.
+          </p>
+        </fieldset>
+         
+        <section class="form-panel" aria-labelledby="season-heading">
+  <h2 id="season-heading"
+      data-en="Season and water"
+      data-hi="मौसम और पानी">
+    Season and water
+  </h2>
+
+  <label for="planting-season"
+         data-en="Which season are you planning for?"
+         data-hi="आप किस मौसम के लिए योजना बना रहे हैं?">
+    Which season are you planning for?
+  </label>
+  <select id="planting-season" name="plantingSeason">
+    <option value=""
+            data-en="Choose a season"
+            data-hi="मौसम चुनें">
+      Choose a season
+    </option>
+    <option value="kharif" data-en="Kharif (monsoon)" data-hi="खरीफ (मानसून)">
+      Kharif (monsoon)
+    </option>
+    <option value="rabi" data-en="Rabi (winter)" data-hi="रबी (सर्दी)">
+      Rabi (winter)
+    </option>
+    <option value="zaid" data-en="Zaid (summer)" data-hi="जायद (गर्मी)">
+      Zaid (summer)
+    </option>
+  </select>
+
+  <label for="water-availability"
+         data-en="How is water available for your farm?"
+         data-hi="आपके खेत में पानी की उपलब्धता कैसी है?">
+    How is water available for your farm?
+  </label>
+  <select id="water-availability" name="waterAvailability">
+    <option value=""
+            data-en="Choose an option"
+            data-hi="एक विकल्प चुनें">
+      Choose an option
+    </option>
+    <option value="irrigated" data-en="Irrigation available" data-hi="सिंचाई उपलब्ध है">
+      Irrigation available
+    </option>
+    <option value="rainfed" data-en="Rain-fed only" data-hi="केवल बारिश पर निर्भर">
+      Rain-fed only
+    </option>
+    <option value="limited" data-en="Limited water" data-hi="पानी सीमित है">
+      Limited water
+    </option>
+    <option value="unknown" data-en="I don't know" data-hi="मुझे नहीं पता">
+      I don't know
+    </option>
+  </select>
+  </section>
+      
+  <section class="weather-panel" aria-labelledby="weather-heading">
+  <h2 id="weather-heading">Local weather</h2>
+
+  <p id="weather-status" role="status" aria-live="polite">
+    Weather will appear after you submit your farm details.
+  </p>
+
+  <div class="weather-cards">
+    <article class="weather-card">
+      <span>Temperature</span>
+      <strong id="weather-temperature">—</strong>
+    </article>
+
+    <article class="weather-card">
+      <span>Humidity</span>
+      <strong id="weather-humidity">—</strong>
+    </article>
+
+    <article class="weather-card">
+      <span>Rain forecast</span>
+      <strong id="weather-rain">—</strong>
+    </article>
+  </div>
+
+  <p class="weather-attribution">
+    Forecast data: <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>
+  </p>
+  </section>
+
+        <button type="submit">
+          <span data-en="Send farm details" data-hi="खेत की जानकारी भेजें">
+            Send farm details
+          </span>
+        </button>
+      </form>
+
+      <section class="content-panel" aria-labelledby="preview-heading">
+        <h2 id="preview-heading"
+            data-en="Want to view the Results page?"
+            data-hi="परिणाम पृष्ठ देखना चाहते हैं?">
+          Want to view the Results page?
+        </h2>
+        <p data-en="The Results page will show the details you submit. Crop suggestions are still being developed."
+           data-hi="परिणाम पृष्ठ पर आपकी भेजी हुई जानकारी दिखेगी। फसल सुझाव की सुविधा अभी बनाई जा रही है।">
+          The Results page will show the details you submit. Crop suggestions
+          are still being developed.
+        </p>
+        <a class="panel-link" href="results.html"
+           data-en="Preview Results" data-hi="परिणाम देखें">
+          Preview Results
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-en="Farm details are kept temporarily in this browser session. They are not permanently saved."
+         data-hi="खेत की जानकारी इस ब्राउज़र सत्र में अस्थायी रूप से रखी जाती है। यह स्थायी रूप से सहेजी नहीं जाती।">
+        Farm details are kept temporarily in this browser session. They are not
+        permanently saved.
+      </p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
