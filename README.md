@@ -1,66 +1,77 @@
-# KrishiInsight
+# 🌾 KrishiInsight
 
-KrishiInsight is a farm planning web application that helps users record basic farm details and review them through a dashboard. It brings together location, soil, season, water availability, and nearby weather information in one place.
+### Practical farm information for clearer planning
 
-> **Project status:** This project is under development. Crop recommendations are not currently available. Dashboard charts summarize submitted farm entries and do not represent verified regional soil conditions.
+KrishiInsight is a farm planning web application where farmers can enter details about their farm and review those submissions on a dashboard. It brings farm location, soil details, planting season, water availability, and nearby weather information together in one place.
 
-## Features
+> **Project status:** KrishiInsight is a working prototype under development. Farm entries can be recorded and reviewed. Crop recommendations are not available yet, and dashboard charts describe submitted entries only.
 
-- Responsive pages for phone and desktop screens
-- English and Hindi language options
-- Farm details form for location, soil type, soil pH, planting season, and water availability
-- Nearby weather information from Open-Meteo when an internet connection is available
-- Express backend with SQLite storage for submitted farm details
-- Dashboard charts based on the records submitted to the app
-- Results page for reviewing submitted farm details
+## What you can do
 
-## Built with
+- Enter a village, town, or district
+- Add soil type and soil pH when known
+- Select a planting season and describe water availability
+- View nearby weather information when an internet connection is available
+- Submit farm details and review saved entries on the dashboard
+- View charts summarizing the submitted farm records
+- Use the interface in English or Hindi
+- Open the responsive interface on a phone or computer
 
-- HTML, CSS, and JavaScript
-- Node.js and Express
-- SQLite with `better-sqlite3`
-- Open-Meteo weather data
+## How it works
 
-## Run locally
+1. Enter the farm information you know.
+2. Submit the form.
+3. KrishiInsight saves the submission in a local SQLite database.
+4. Review submitted records and summary charts on the dashboard.
 
-You need Node.js installed.
+The charts describe only the entries made in this app. They do not show verified soil conditions for an entire region.
 
-1. Open a terminal in the project folder.
-2. Go to the backend folder:
+## Technology
 
-   ```powershell
-   cd backend
-   ```
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Node.js, Express
+- **Storage:** SQLite with `better-sqlite3`
+- **Weather:** Open-Meteo
 
-3. Install the backend packages:
+## Run on your computer
 
-   ```powershell
-   npm install
-   ```
+Install Node.js first. Then open a terminal in the `KrishiInsight` project folder and run:
 
-4. Start the server:
+```powershell
+cd backend
+npm.cmd install
+node server.js
+```
 
-   ```powershell
-   node server.js
-   ```
+Keep the terminal open while using the app. In your browser, visit:
 
-5. Keep the terminal open and visit [http://localhost:3000](http://localhost:3000) in your browser.
+[http://localhost:3000](http://localhost:3000)
 
-## Data and limitations
+## Project folders
 
-Farm submissions are stored in a local SQLite database on the computer running the backend. The database file is not included in this repository.
+```text
+KrishiInsight/
+├── analytics/       # Future data analysis work
+├── backend/         # Express server and SQLite setup
+├── docs/            # Design and page planning notes
+└── frontend/        # Website pages, styles, and JavaScript
+```
 
-Weather data needs an internet connection and may describe a nearby area rather than the exact conditions on an individual farm. Dashboard charts show submitted records only. They should not be interpreted as regional agricultural research or a soil diagnosis.
+## Current limitations
 
-Crop recommendations are not available yet. KrishiInsight is intended to support planning and does not guarantee crop performance or replace advice from a local agricultural expert.
+- Crop recommendations have not been implemented.
+- Weather information requires an internet connection and may describe a nearby area rather than the exact conditions on a farm.
+- The SQLite database is stored locally on the computer running the backend. It is not included in this GitHub repository.
+- Dashboard charts summarize submitted records; they are not agricultural research or a soil diagnosis.
+- KrishiInsight supports farm planning. It cannot guarantee crop performance or replace guidance from a local agricultural expert.
 
-## Future improvements
+## Roadmap
 
-- Build and verify a crop recommendation method using reliable agricultural sources
-- Improve weather and location support
-- Add secure user accounts and hosted data storage
-- Deploy the application so it can be accessed online
+- Develop a crop suggestion method supported by reliable agricultural sources
+- Improve location and weather information
+- Add secure accounts and hosted data storage
+- Deploy the application for online access
 
 ## License
 
-No license has been selected yet. Ask the project owner before reusing or distributing this code.
+No license has been added yet. Please contact the project owner before reusing or distributing this project.
